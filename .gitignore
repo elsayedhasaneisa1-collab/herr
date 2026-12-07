@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# local data and uploads
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# tests and reports
+test-results/
+playwright-report/
+coverage/
+
+# logs
+*.log
+npm-debug.log*
+
+# operating system
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
